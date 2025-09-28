@@ -1,0 +1,6 @@
+@GeminiTranslate.Api_HostAddress = http://localhost:5009
+
+GET {{GeminiTranslate.Api_HostAddress}}/weatherforecast/
+Accept: application/json
+
+###

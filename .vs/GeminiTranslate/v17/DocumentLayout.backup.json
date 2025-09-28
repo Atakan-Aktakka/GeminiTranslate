@@ -1,0 +1,309 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\ataka\\source\\repos\\GeminiTranslate\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{04FC9EF0-1A59-48B6-9CE6-3968F67B7CAE}|GeminiTranslate.Infrastructure\\GeminiTranslate.Infrastructure.csproj|c:\\users\\ataka\\source\\repos\\geminitranslate\\geminitranslate.infrastructure\\geminitranslate.infrastructure.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|",
+      "RelativeMoniker": "D:0:0:{04FC9EF0-1A59-48B6-9CE6-3968F67B7CAE}|GeminiTranslate.Infrastructure\\GeminiTranslate.Infrastructure.csproj|solutionrelative:geminitranslate.infrastructure\\geminitranslate.infrastructure.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{04FC9EF0-1A59-48B6-9CE6-3968F67B7CAE}|GeminiTranslate.Infrastructure\\GeminiTranslate.Infrastructure.csproj|c:\\users\\ataka\\source\\repos\\geminitranslate\\geminitranslate.infrastructure\\appdbcontext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{04FC9EF0-1A59-48B6-9CE6-3968F67B7CAE}|GeminiTranslate.Infrastructure\\GeminiTranslate.Infrastructure.csproj|solutionrelative:geminitranslate.infrastructure\\appdbcontext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{F40626ED-8DF4-42BC-9D1D-50038F2842DD}|GeminiTranslate.Application\\GeminiTranslate.Application.csproj|c:\\users\\ataka\\source\\repos\\geminitranslate\\geminitranslate.application\\managers\\translationservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{F40626ED-8DF4-42BC-9D1D-50038F2842DD}|GeminiTranslate.Application\\GeminiTranslate.Application.csproj|solutionrelative:geminitranslate.application\\managers\\translationservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{D5B123AD-5A89-44B5-9669-4097A1E030B9}|GeminiTranslate.Domain\\GeminiTranslate.Domain.csproj|c:\\users\\ataka\\source\\repos\\geminitranslate\\geminitranslate.domain\\translate\\translationlog.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{D5B123AD-5A89-44B5-9669-4097A1E030B9}|GeminiTranslate.Domain\\GeminiTranslate.Domain.csproj|solutionrelative:geminitranslate.domain\\translate\\translationlog.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{D5B123AD-5A89-44B5-9669-4097A1E030B9}|GeminiTranslate.Domain\\GeminiTranslate.Domain.csproj|c:\\users\\ataka\\source\\repos\\geminitranslate\\geminitranslate.domain\\auth\\applicationuser.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{D5B123AD-5A89-44B5-9669-4097A1E030B9}|GeminiTranslate.Domain\\GeminiTranslate.Domain.csproj|solutionrelative:geminitranslate.domain\\auth\\applicationuser.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{186FD4D8-E6A1-4B63-A53C-400626E38409}|GeminiTranslate.Api\\GeminiTranslate.Api.csproj|c:\\users\\ataka\\source\\repos\\geminitranslate\\geminitranslate.api\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{186FD4D8-E6A1-4B63-A53C-400626E38409}|GeminiTranslate.Api\\GeminiTranslate.Api.csproj|solutionrelative:geminitranslate.api\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{186FD4D8-E6A1-4B63-A53C-400626E38409}|GeminiTranslate.Api\\GeminiTranslate.Api.csproj|c:\\users\\ataka\\source\\repos\\geminitranslate\\geminitranslate.api\\controllers\\translationscontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{186FD4D8-E6A1-4B63-A53C-400626E38409}|GeminiTranslate.Api\\GeminiTranslate.Api.csproj|solutionrelative:geminitranslate.api\\controllers\\translationscontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{F40626ED-8DF4-42BC-9D1D-50038F2842DD}|GeminiTranslate.Application\\GeminiTranslate.Application.csproj|c:\\users\\ataka\\source\\repos\\geminitranslate\\geminitranslate.application\\services\\itranslationservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{F40626ED-8DF4-42BC-9D1D-50038F2842DD}|GeminiTranslate.Application\\GeminiTranslate.Application.csproj|solutionrelative:geminitranslate.application\\services\\itranslationservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{F40626ED-8DF4-42BC-9D1D-50038F2842DD}|GeminiTranslate.Application\\GeminiTranslate.Application.csproj|c:\\users\\ataka\\source\\repos\\geminitranslate\\geminitranslate.application\\dtos\\userdtos\\userregisterrequest.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{F40626ED-8DF4-42BC-9D1D-50038F2842DD}|GeminiTranslate.Application\\GeminiTranslate.Application.csproj|solutionrelative:geminitranslate.application\\dtos\\userdtos\\userregisterrequest.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{F40626ED-8DF4-42BC-9D1D-50038F2842DD}|GeminiTranslate.Application\\GeminiTranslate.Application.csproj|c:\\users\\ataka\\source\\repos\\geminitranslate\\geminitranslate.application\\dtos\\userdtos\\userloginrequest.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{F40626ED-8DF4-42BC-9D1D-50038F2842DD}|GeminiTranslate.Application\\GeminiTranslate.Application.csproj|solutionrelative:geminitranslate.application\\dtos\\userdtos\\userloginrequest.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{F40626ED-8DF4-42BC-9D1D-50038F2842DD}|GeminiTranslate.Application\\GeminiTranslate.Application.csproj|c:\\users\\ataka\\source\\repos\\geminitranslate\\geminitranslate.application\\dtos\\translatedtos\\translatetextrequest.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{F40626ED-8DF4-42BC-9D1D-50038F2842DD}|GeminiTranslate.Application\\GeminiTranslate.Application.csproj|solutionrelative:geminitranslate.application\\dtos\\translatedtos\\translatetextrequest.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{04FC9EF0-1A59-48B6-9CE6-3968F67B7CAE}|GeminiTranslate.Infrastructure\\GeminiTranslate.Infrastructure.csproj|c:\\users\\ataka\\source\\repos\\geminitranslate\\geminitranslate.infrastructure\\repository\\translationlogrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{04FC9EF0-1A59-48B6-9CE6-3968F67B7CAE}|GeminiTranslate.Infrastructure\\GeminiTranslate.Infrastructure.csproj|solutionrelative:geminitranslate.infrastructure\\repository\\translationlogrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{04FC9EF0-1A59-48B6-9CE6-3968F67B7CAE}|GeminiTranslate.Infrastructure\\GeminiTranslate.Infrastructure.csproj|c:\\users\\ataka\\source\\repos\\geminitranslate\\geminitranslate.infrastructure\\interfaces\\itranslationlogrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{04FC9EF0-1A59-48B6-9CE6-3968F67B7CAE}|GeminiTranslate.Infrastructure\\GeminiTranslate.Infrastructure.csproj|solutionrelative:geminitranslate.infrastructure\\interfaces\\itranslationlogrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{F40626ED-8DF4-42BC-9D1D-50038F2842DD}|GeminiTranslate.Application\\GeminiTranslate.Application.csproj|c:\\users\\ataka\\source\\repos\\geminitranslate\\geminitranslate.application\\dtos\\translatedtos\\translatejsonresponse.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{F40626ED-8DF4-42BC-9D1D-50038F2842DD}|GeminiTranslate.Application\\GeminiTranslate.Application.csproj|solutionrelative:geminitranslate.application\\dtos\\translatedtos\\translatejsonresponse.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{F40626ED-8DF4-42BC-9D1D-50038F2842DD}|GeminiTranslate.Application\\GeminiTranslate.Application.csproj|c:\\users\\ataka\\source\\repos\\geminitranslate\\geminitranslate.application\\dtos\\translatedtos\\translationlogdto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{F40626ED-8DF4-42BC-9D1D-50038F2842DD}|GeminiTranslate.Application\\GeminiTranslate.Application.csproj|solutionrelative:geminitranslate.application\\dtos\\translatedtos\\translationlogdto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{D5B123AD-5A89-44B5-9669-4097A1E030B9}|GeminiTranslate.Domain\\GeminiTranslate.Domain.csproj|c:\\users\\ataka\\source\\repos\\geminitranslate\\geminitranslate.domain\\geminitranslate.domain.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|",
+      "RelativeMoniker": "D:0:0:{D5B123AD-5A89-44B5-9669-4097A1E030B9}|GeminiTranslate.Domain\\GeminiTranslate.Domain.csproj|solutionrelative:geminitranslate.domain\\geminitranslate.domain.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{F40626ED-8DF4-42BC-9D1D-50038F2842DD}|GeminiTranslate.Application\\GeminiTranslate.Application.csproj|c:\\users\\ataka\\source\\repos\\geminitranslate\\geminitranslate.application\\class1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{F40626ED-8DF4-42BC-9D1D-50038F2842DD}|GeminiTranslate.Application\\GeminiTranslate.Application.csproj|solutionrelative:geminitranslate.application\\class1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 0,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "GeminiTranslate.Infrastructure",
+              "DocumentMoniker": "C:\\Users\\ataka\\source\\repos\\GeminiTranslate\\GeminiTranslate.Infrastructure\\GeminiTranslate.Infrastructure.csproj",
+              "RelativeDocumentMoniker": "GeminiTranslate.Infrastructure\\GeminiTranslate.Infrastructure.csproj",
+              "ToolTip": "C:\\Users\\ataka\\source\\repos\\GeminiTranslate\\GeminiTranslate.Infrastructure\\GeminiTranslate.Infrastructure.csproj",
+              "RelativeToolTip": "GeminiTranslate.Infrastructure\\GeminiTranslate.Infrastructure.csproj",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000758|",
+              "WhenOpened": "2025-09-28T15:24:42.451Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "Program.cs",
+              "DocumentMoniker": "C:\\Users\\ataka\\source\\repos\\GeminiTranslate\\GeminiTranslate.Api\\Program.cs",
+              "RelativeDocumentMoniker": "GeminiTranslate.Api\\Program.cs",
+              "ToolTip": "C:\\Users\\ataka\\source\\repos\\GeminiTranslate\\GeminiTranslate.Api\\Program.cs",
+              "RelativeToolTip": "GeminiTranslate.Api\\Program.cs",
+              "ViewState": "AgIAADMAAAAAAAAAAAAAAB8AAAAVAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-28T15:06:21.392Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "ApplicationUser.cs",
+              "DocumentMoniker": "C:\\Users\\ataka\\source\\repos\\GeminiTranslate\\GeminiTranslate.Domain\\Auth\\ApplicationUser.cs",
+              "RelativeDocumentMoniker": "GeminiTranslate.Domain\\Auth\\ApplicationUser.cs",
+              "ToolTip": "C:\\Users\\ataka\\source\\repos\\GeminiTranslate\\GeminiTranslate.Domain\\Auth\\ApplicationUser.cs",
+              "RelativeToolTip": "GeminiTranslate.Domain\\Auth\\ApplicationUser.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA0AAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-28T14:55:26.163Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "TranslationLog.cs",
+              "DocumentMoniker": "C:\\Users\\ataka\\source\\repos\\GeminiTranslate\\GeminiTranslate.Domain\\Translate\\TranslationLog.cs",
+              "RelativeDocumentMoniker": "GeminiTranslate.Domain\\Translate\\TranslationLog.cs",
+              "ToolTip": "C:\\Users\\ataka\\source\\repos\\GeminiTranslate\\GeminiTranslate.Domain\\Translate\\TranslationLog.cs",
+              "RelativeToolTip": "GeminiTranslate.Domain\\Translate\\TranslationLog.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAsAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-28T14:47:12.551Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "TranslationService.cs",
+              "DocumentMoniker": "C:\\Users\\ataka\\source\\repos\\GeminiTranslate\\GeminiTranslate.Application\\Managers\\TranslationService.cs",
+              "RelativeDocumentMoniker": "GeminiTranslate.Application\\Managers\\TranslationService.cs",
+              "ToolTip": "C:\\Users\\ataka\\source\\repos\\GeminiTranslate\\GeminiTranslate.Application\\Managers\\TranslationService.cs",
+              "RelativeToolTip": "GeminiTranslate.Application\\Managers\\TranslationService.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAACEAAAAfAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-28T15:04:14.547Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "AppDbContext.cs",
+              "DocumentMoniker": "C:\\Users\\ataka\\source\\repos\\GeminiTranslate\\GeminiTranslate.Infrastructure\\AppDbContext.cs",
+              "RelativeDocumentMoniker": "GeminiTranslate.Infrastructure\\AppDbContext.cs",
+              "ToolTip": "C:\\Users\\ataka\\source\\repos\\GeminiTranslate\\GeminiTranslate.Infrastructure\\AppDbContext.cs",
+              "RelativeToolTip": "GeminiTranslate.Infrastructure\\AppDbContext.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAqwBsAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-28T14:50:00.253Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "TranslationsController.cs",
+              "DocumentMoniker": "C:\\Users\\ataka\\source\\repos\\GeminiTranslate\\GeminiTranslate.Api\\Controllers\\TranslationsController.cs",
+              "RelativeDocumentMoniker": "GeminiTranslate.Api\\Controllers\\TranslationsController.cs",
+              "ToolTip": "C:\\Users\\ataka\\source\\repos\\GeminiTranslate\\GeminiTranslate.Api\\Controllers\\TranslationsController.cs",
+              "RelativeToolTip": "GeminiTranslate.Api\\Controllers\\TranslationsController.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAACEAAAAFAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-28T15:05:23.522Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 7,
+              "Title": "ITranslationService.cs",
+              "DocumentMoniker": "C:\\Users\\ataka\\source\\repos\\GeminiTranslate\\GeminiTranslate.Application\\Services\\ITranslationService.cs",
+              "RelativeDocumentMoniker": "GeminiTranslate.Application\\Services\\ITranslationService.cs",
+              "ToolTip": "C:\\Users\\ataka\\source\\repos\\GeminiTranslate\\GeminiTranslate.Application\\Services\\ITranslationService.cs",
+              "RelativeToolTip": "GeminiTranslate.Application\\Services\\ITranslationService.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAkAAAAUAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-28T15:02:52.392Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 8,
+              "Title": "UserRegisterRequest.cs",
+              "DocumentMoniker": "C:\\Users\\ataka\\source\\repos\\GeminiTranslate\\GeminiTranslate.Application\\DTOs\\UserDTOs\\UserRegisterRequest.cs",
+              "RelativeDocumentMoniker": "GeminiTranslate.Application\\DTOs\\UserDTOs\\UserRegisterRequest.cs",
+              "ToolTip": "C:\\Users\\ataka\\source\\repos\\GeminiTranslate\\GeminiTranslate.Application\\DTOs\\UserDTOs\\UserRegisterRequest.cs",
+              "RelativeToolTip": "GeminiTranslate.Application\\DTOs\\UserDTOs\\UserRegisterRequest.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA0AAAAFAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-28T15:00:57.154Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 9,
+              "Title": "UserLoginRequest.cs",
+              "DocumentMoniker": "C:\\Users\\ataka\\source\\repos\\GeminiTranslate\\GeminiTranslate.Application\\DTOs\\UserDTOs\\UserLoginRequest.cs",
+              "RelativeDocumentMoniker": "GeminiTranslate.Application\\DTOs\\UserDTOs\\UserLoginRequest.cs",
+              "ToolTip": "C:\\Users\\ataka\\source\\repos\\GeminiTranslate\\GeminiTranslate.Application\\DTOs\\UserDTOs\\UserLoginRequest.cs",
+              "RelativeToolTip": "GeminiTranslate.Application\\DTOs\\UserDTOs\\UserLoginRequest.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAgAAAAKAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-28T15:00:28.342Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 10,
+              "Title": "TranslateTextRequest.cs",
+              "DocumentMoniker": "C:\\Users\\ataka\\source\\repos\\GeminiTranslate\\GeminiTranslate.Application\\DTOs\\TranslateDTOs\\TranslateTextRequest.cs",
+              "RelativeDocumentMoniker": "GeminiTranslate.Application\\DTOs\\TranslateDTOs\\TranslateTextRequest.cs",
+              "ToolTip": "C:\\Users\\ataka\\source\\repos\\GeminiTranslate\\GeminiTranslate.Application\\DTOs\\TranslateDTOs\\TranslateTextRequest.cs",
+              "RelativeToolTip": "GeminiTranslate.Application\\DTOs\\TranslateDTOs\\TranslateTextRequest.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAgAAAAKAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-28T15:00:03.24Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 12,
+              "Title": "ITranslationLogRepository.cs",
+              "DocumentMoniker": "C:\\Users\\ataka\\source\\repos\\GeminiTranslate\\GeminiTranslate.Infrastructure\\Interfaces\\ITranslationLogRepository.cs",
+              "RelativeDocumentMoniker": "GeminiTranslate.Infrastructure\\Interfaces\\ITranslationLogRepository.cs",
+              "ToolTip": "C:\\Users\\ataka\\source\\repos\\GeminiTranslate\\GeminiTranslate.Infrastructure\\Interfaces\\ITranslationLogRepository.cs",
+              "RelativeToolTip": "GeminiTranslate.Infrastructure\\Interfaces\\ITranslationLogRepository.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAEAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-28T14:46:38.688Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 11,
+              "Title": "TranslationLogRepository.cs",
+              "DocumentMoniker": "C:\\Users\\ataka\\source\\repos\\GeminiTranslate\\GeminiTranslate.Infrastructure\\Repository\\TranslationLogRepository.cs",
+              "RelativeDocumentMoniker": "GeminiTranslate.Infrastructure\\Repository\\TranslationLogRepository.cs",
+              "ToolTip": "C:\\Users\\ataka\\source\\repos\\GeminiTranslate\\GeminiTranslate.Infrastructure\\Repository\\TranslationLogRepository.cs",
+              "RelativeToolTip": "GeminiTranslate.Infrastructure\\Repository\\TranslationLogRepository.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAB8AAAAWAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-28T14:47:48.071Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 13,
+              "Title": "TranslateJsonResponse.cs",
+              "DocumentMoniker": "C:\\Users\\ataka\\source\\repos\\GeminiTranslate\\GeminiTranslate.Application\\DTOs\\TranslateDTOs\\TranslateJsonResponse.cs",
+              "RelativeDocumentMoniker": "GeminiTranslate.Application\\DTOs\\TranslateDTOs\\TranslateJsonResponse.cs",
+              "ToolTip": "C:\\Users\\ataka\\source\\repos\\GeminiTranslate\\GeminiTranslate.Application\\DTOs\\TranslateDTOs\\TranslateJsonResponse.cs",
+              "RelativeToolTip": "GeminiTranslate.Application\\DTOs\\TranslateDTOs\\TranslateJsonResponse.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAwAAAAzAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-28T14:49:33.861Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 14,
+              "Title": "TranslationLogDto.cs",
+              "DocumentMoniker": "C:\\Users\\ataka\\source\\repos\\GeminiTranslate\\GeminiTranslate.Application\\DTOs\\TranslateDTOs\\TranslationLogDto.cs",
+              "RelativeDocumentMoniker": "GeminiTranslate.Application\\DTOs\\TranslateDTOs\\TranslationLogDto.cs",
+              "ToolTip": "C:\\Users\\ataka\\source\\repos\\GeminiTranslate\\GeminiTranslate.Application\\DTOs\\TranslateDTOs\\TranslationLogDto.cs",
+              "RelativeToolTip": "GeminiTranslate.Application\\DTOs\\TranslateDTOs\\TranslationLogDto.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA0AAAAvAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-28T14:49:02.015Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 15,
+              "Title": "GeminiTranslate.Domain.csproj",
+              "DocumentMoniker": "C:\\Users\\ataka\\source\\repos\\GeminiTranslate\\GeminiTranslate.Domain\\GeminiTranslate.Domain.csproj",
+              "RelativeDocumentMoniker": "GeminiTranslate.Domain\\GeminiTranslate.Domain.csproj",
+              "ToolTip": "C:\\Users\\ataka\\source\\repos\\GeminiTranslate\\GeminiTranslate.Domain\\GeminiTranslate.Domain.csproj",
+              "RelativeToolTip": "GeminiTranslate.Domain\\GeminiTranslate.Domain.csproj",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000758|",
+              "WhenOpened": "2025-09-28T13:54:48.854Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 16,
+              "Title": "Class1.cs",
+              "DocumentMoniker": "C:\\Users\\ataka\\source\\repos\\GeminiTranslate\\GeminiTranslate.Application\\Class1.cs",
+              "RelativeDocumentMoniker": "GeminiTranslate.Application\\Class1.cs",
+              "ToolTip": "C:\\Users\\ataka\\source\\repos\\GeminiTranslate\\GeminiTranslate.Application\\Class1.cs",
+              "RelativeToolTip": "GeminiTranslate.Application\\Class1.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-28T13:54:15.201Z",
+              "EditorCaption": ""
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
